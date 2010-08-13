@@ -1,5 +1,3 @@
-Welcome to the celery wiki!
-
 h1. Getting Involved
 
 * Discuss the framework at the "Celery mailing list":http://groups.google.com/group/celery-users
