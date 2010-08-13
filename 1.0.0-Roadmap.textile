@@ -1,8 +1,8 @@
 h2. General goals
 
-* Homepage (need designer)
-* User-Guide Documentation
-* Tutorials
+* Homepage -(need designer)-
+* User-Guide Documentation, (need editors/proofreaders)
+* -Tutorials-
 * -Test Coverage (mostly there)-
 * -Python 2.4 compatibility-
 
@@ -16,14 +16,14 @@ h3. -0.9.0- -(2009-11)-
       -(then we don't have to use the database anymore)-
 
 h3. 1.0.0 (2010-01)
-* -Monitoring (celerymon, ask/events)-
+* -Monitoring (events)-
 * -Revoking/Deleting tasks-
+* -Save TaskSet (bradjasper/save_taskset)-
 
 
 h3. 1.2.0 (2010-01)
 * multiprocessing time limits
 * multiprocessing accept callbacks (ack safety)
-* Save TaskSet (bradjasper/save_taskset)
 * Always use AMQP to send result, but use backends to save at first fetch.
 
 h2. Not on the roadmap, but may be included.
