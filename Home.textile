@@ -5,6 +5,13 @@ h1. Getting Involved
 * Follow "asksol":http://twitter.com/asksol on twitter to keep up to date
 * View the "Source":http://github.com/ask/celery
 
+h1. Sites/Companies using Celery
+
+See [[using]]
+
+h1. Projects/Applications using Celery
+
+See [[using]]
 
 h1. Development
 
