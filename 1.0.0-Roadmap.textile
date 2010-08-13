@@ -14,3 +14,4 @@ Maybe:
 * AMQP Connection Pooling
 * ChainTask (siwu)
 * ResumeableTaskSet (jkozera)
+* Rate/Process Limiting.
