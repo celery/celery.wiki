@@ -26,3 +26,8 @@ h2. Caveats
 h1. Notes
 
 I can't believe I didn't think of this before. It makes so much more sense.
+
+
+h1. Branch
+
+The celerybeat branch is at: http://github.com/ask/celery/tree/beat
