@@ -9,18 +9,23 @@ h2. General
 * Test Coverage (mostly there)
 * Python 2.4 compatibility
 
-h2. Features
+h2. Roadmap
 
-* multiprocessing time limits
-* multiprocessing accept callbacks (ack safety)
-* Monitoring (celerymon)
-* Save TaskSet (bradjasper)
+h3. -0.9.0- -(2009-11)-
 * -Rename "DONE" -> "SUCCESS"-
 * -Remove supervisor-
 * -Rate/Process Limiting.-
 * -Make only one worker responsible for triggering periodic tasks-
       -(then we don't have to use the database anymore)-
 
-h3. Maybe
+h3. 0.9.2 (2009-12)
+* multiprocessing time limits
+* multiprocessing accept callbacks (ack safety)
+* Save TaskSet (bradjasper/save_taskset)
+
+h3. 0.9.4 (2010-01)
+* Monitoring (celerymon, ask/events)
+
+h2. Not on the roadmap, but may be included.
 * ChainTask (siwu)
 * ResumeableTaskSet (jkozera)
