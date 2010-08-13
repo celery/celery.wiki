@@ -2,10 +2,10 @@ Welcome to the celery wiki!
 
 h1. Getting Involved
 
-* Discuss the framework at the "Express Google Group":http://groups.google.com/group/express-js
-* Post an issue or feature request at the "Issue Queue":http://github.com/visionmedia/express/issues
-* Follow "tjholowaychuk":http://twitter.com/tjholowaychuk on twitter to keep up to date
-* View the "Source":http://github.com/visionmedia/express
+* Discuss the framework at the "Celery mailing list":http://groups.google.com/group/celery-users
+* Post an issue or feature request at the "Issue Tracker":http://github.com/ask/celery/issues
+* Follow "asksol":http://twitter.com/asksol on twitter to keep up to date
+* View the "Source":http://github.com/ask/celery
 
 
 h1. Development
