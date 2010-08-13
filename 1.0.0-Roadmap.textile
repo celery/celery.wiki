@@ -16,6 +16,5 @@ This is the focus of the 1.0 release:
       -(then we don't have to use the database anymore)-
 Maybe:
 
-* AMQP Connection Pooling
 * ChainTask (siwu)
 * ResumeableTaskSet (jkozera)
