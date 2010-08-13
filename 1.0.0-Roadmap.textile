@@ -8,12 +8,14 @@ This is the focus of the 1.0 release:
 * multiprocessing accept callbacks (ack safety)
 * Administration and monitoring (django admin integration being worked on by siwu)
 * Python 2.4 compatibility
-
+* Save TaskSet (bradjasper)
+* -Rename "DONE" -> "SUCCESS"-
+* -Remove supervisor-
+* -Rate/Process Limiting.-
+* -Make only one worker responsible for triggering periodic tasks-
+      -(then we don't have to use the database anymore)-
 Maybe:
 
 * AMQP Connection Pooling
 * ChainTask (siwu)
 * ResumeableTaskSet (jkozera)
-* Rate/Process Limiting.
-* Make only one worker responsible for triggering periodic tasks
-      (then we don't have to use the database anymore)
