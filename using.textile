@@ -7,6 +7,8 @@ that extends the functionality of Celery, please add it to this list.
 
 * "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
 
+* "celery-pylons":http://bitbucket.org/ianschenck/celery-pylons/ by ianschenck — pylons config loader and paster commands for Celery.
+
 * "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
 
 * "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
