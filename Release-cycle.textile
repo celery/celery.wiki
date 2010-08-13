@@ -9,7 +9,7 @@ If the version is a development preview it will include an extra identifier stri
 ** A stable release
 * @2.1.0a1@
 ** A development release
-* @major.minor.release@
+* @major.minor.release(meta?)@
 ** Component breakdown
 
 Stable releases are published at "PyPI":http://pypi.python.org/pypi/celery
