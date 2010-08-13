@@ -1,0 +1,4 @@
+Someone should search the IRC logs and mailing-list archive for these,
+and when we find often answered questions, add them here:
+
+* Status of priorities.
