@@ -16,7 +16,7 @@ CELERY_QUEUES = {
     },
 }
 CELERY_DEFAULT_ROUTING_KEY = "celery" # old CELERY_PUBLISHER_ROUTING_KEY
-CELERY_DEFAULT_QUEUE = "celery" # The default queue to use.
+CELERY_DEFAULT_QUEUE = "celery" # The default queue to use. (old: AMQP_CONSUMER_QUEUE)
 CELERY_DEFAULT_EXCHANGE = "celery" # The default exchange to use.
 CELERY_DEFAULT_EXCHANGE_TYPE = "direct" # Default exchange type.
 </code>
