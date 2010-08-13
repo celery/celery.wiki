@@ -32,4 +32,6 @@ Please add your company/website to this list.
 
 * "YippieMove":http://www.yippiemove.com
 
-* "Whiskey Media":http://www.whiskeymedia.com
+* "Storybird":http://storybird.com
+
+* "NewsBlur":http://www.newsblur.com
