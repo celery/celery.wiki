@@ -13,6 +13,8 @@ that extends the functionality of Celery, please add it to this list.
 
 * "durian":http://github.com/ask/durian by ask — Webhooks for Django.
 
+* "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
+
 
 h1. Companies/websites using Celery
 
