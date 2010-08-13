@@ -7,7 +7,7 @@ This is the focus of the 1.0 release:
 * multiprocessing time limits
 * multiprocessing accept callbacks (ack safety)
 * Administration and monitoring (django admin integration being worked on by siwu)
-
+* Python 2.4 compatibility
 
 Maybe:
 
