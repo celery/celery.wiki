@@ -1,4 +1,4 @@
-h1. Release Cycle
+h1. Version numbers
 
 Version numbers consists of a major version, minor version and a release number.
 When the minor version is even, it's a stable release, when it's odd it's a development release.
