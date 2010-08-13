@@ -25,3 +25,5 @@ Please add your company/website to this list.
 * "Domain51":http://domain51.com
 
 * "MyNews":http://www.mynews.es
+
+* "Mahalo":http://www.mahalo.com
