@@ -1,0 +1,37 @@
+
+h2. 2.1.0 (TBA)
+
+* Option to use "Kombu":kombu instead of Carrot (http://ask.github.com/kombu)
+
+[kombu]http://ask.github.com/kombu/
+
+* multiprocessing stability: Include Ask's patch for "Python Issue 9205":Py9205
+
+[Py9205]http://bugs.python.org/issue9205
+
+* Snapshots & Cameras
+
+    e.g. takes snapshots of cluster state at intervals and stores them in a database,
+    for monitoring that doesn't have to be real-time.
+
+    django-celery ships with a camera that stores snapshots of the cluster state in the database.
+    The Django admin interface can then be used to view currently running and the history of executed tasks.
+
+
+* Custom celerybeat schedule stores.
+
+The periodic task schedule is moved out of the task registry.
+<code>PeriodicTask</code> classes/<code>@periodic_task</code> decorator will be deprecated,
+replaced by a configuration setting, and the ability to create custom schedule stores will be added.
+
+Django-celery will ship with the ability to store the schedule in the database,
+where the schedule can be modified in the Django admin interface.
+
+<pre>
+<code>
+    CELERYBEAT_SCHEDULE = {
+        name: dict(name=task_name, schedule=run_every,
+                   args=(), kwargs={}, options={}, relative=False)
+    }
+</code>
+</pre>
