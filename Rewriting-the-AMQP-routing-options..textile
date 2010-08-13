@@ -1,6 +1,6 @@
 h1. Status
 
-Not implemented.
+Implemented in branch: http://github.com/ask/celery/tree/newroutingsettings
 
 h1. New naming scheme.
 
