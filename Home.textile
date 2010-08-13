@@ -15,7 +15,7 @@ See [[using]]
 
 h1. Development
 
-[[1.0.0 Roadmap]]
+[[Roadmap]]
 [[Release cycle]]
 [[Release Procedure]]
 
