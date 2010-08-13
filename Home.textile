@@ -21,6 +21,6 @@ h1. Development
 
 h2. Proposals
 
-[[Rewriting the periodic task service.]]
-[[Revoking Tasks]]
-[[Rewriting the AMQP routing options.]]
+-[[Rewriting the periodic task service.]]-
+-[[Revoking Tasks]]-
+-[[Rewriting the AMQP routing options.]]-
