@@ -1,0 +1,23 @@
+h1. Projects / Applications using/for Celery.
+
+If you have a project or application using Celery, or if you have something
+that extends the functionality of Celery, please add it to this list.
+
+* "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
+
+* "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
+
+* "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
+
+* "mixpanel-celery":http://github.com/winhamwr/mixpanel-celery by winhamwr — Asynchronous event tracking for Mixpanel using Celery.
+
+* "durian":http://github.com/ask/durian by ask — Webhooks for Django.
+
+
+h1. Companies/websites using Celery
+
+Please add your company/website to this list.
+
+* "Opera Software":http://opera.com
+
+
