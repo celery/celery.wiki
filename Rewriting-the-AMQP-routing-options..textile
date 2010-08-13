@@ -1,6 +1,6 @@
 h1. Status
 
-Implemented in branch: http://github.com/ask/celery/tree/newroutingsettings
+Implemented in the @master@ branch, on track for 1.0. 
 
 h1. New naming scheme.
 
