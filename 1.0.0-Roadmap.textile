@@ -1,7 +1,9 @@
-h2. General goals
+h2. Missing for 1.0.0
 
 * Homepage -(need designer)-
 * User-Guide Documentation, (need editors/proofreaders)
+* save_taskset not retrieving cached result, only saving. Also needs to be implemented for K/V-store.
+* Needs user testing.
 * -Tutorials-
 * -Test Coverage (mostly there)-
 * -Python 2.4 compatibility-
