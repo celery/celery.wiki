@@ -6,3 +6,4 @@ This is the focus of the 1.0 release:
 * multiprocessing time limits
 * multiprocessing accept callbacks (ack safety)
 * QOS prefetch count
+* Administration and monitoring (django admin integration being worked on by siwu)
