@@ -21,3 +21,5 @@ Please add your company/website to this list.
 * "Opera Software":http://opera.com
 
 * "Domain51":http://domain51.com
+
+* "MyNews":http://www.mynews.es
