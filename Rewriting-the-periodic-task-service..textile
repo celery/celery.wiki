@@ -1,3 +1,7 @@
+h1. Status
+
+Implemented in the @master@ branch, on track for 1.0.
+
 h1. Current state
 
 The current solution is very complex. The current state and timestamps for the periodic tasks is stored in a database table (either SQL or MongoDB). Every celeryd worker server is responsible for triggering these tasks, and thus we have to carefully make sure that race conditions doesn't occur. This is solved by table locking and drifting the servers apart in time (to decrease the probability of collisions).
