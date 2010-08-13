@@ -3,6 +3,8 @@ h1. Projects / Applications using/for Celery.
 If you have a project or application using Celery, or if you have something
 that extends the functionality of Celery, please add it to this list.
 
+* "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
+
 * "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
 
 * "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
