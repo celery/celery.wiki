@@ -17,13 +17,16 @@ h3. -0.9.0- -(2009-11)-
 * -Make only one worker responsible for triggering periodic tasks-
       -(then we don't have to use the database anymore)-
 
-h3. 1.0.0 (2010-01)
+h3. 1.0.0 (2010-02-10)
 * -Monitoring (events)-
 * -Revoking/Deleting tasks-
 * -Save TaskSet (bradjasper/save_taskset)-
 
 
-h3. 1.2.0 (2010-01)
+h3. 1.2.0 (2010-03)
+
+Django MultiDB
+
 * multiprocessing time limits
 * multiprocessing accept callbacks (ack safety)
 * Always use AMQP to send result, but use backends to save at first fetch.
