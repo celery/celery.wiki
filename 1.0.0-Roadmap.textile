@@ -1,7 +1,7 @@
 This is the focus of the 1.0 release:
 
 
-h2. General
+h2. General goals
 
 * Homepage (need designer)
 * User-Guide Documentation
@@ -9,7 +9,7 @@ h2. General
 * Test Coverage (mostly there)
 * Python 2.4 compatibility
 
-h2. Roadmap
+h2. Feature Roadmap
 
 h3. -0.9.0- -(2009-11)-
 * -Rename "DONE" -> "SUCCESS"-
