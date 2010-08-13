@@ -23,11 +23,6 @@ h2. Caveats
 * Can't dynamically register new tasks, but feature could be added later (e.g. by sending a message to the service) if there's a need.
 
 
-h1. Notes
+h1. Trying the code
 
-I can't believe I didn't think of this before. It makes so much more sense.
-
-
-h1. Branch
-
-The celerybeat branch is at: http://github.com/ask/celery/tree/beat
+Celerybeat is currently in the master branch (0.9.x) http://github.com/ask/celery/tree/master
