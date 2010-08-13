@@ -7,6 +7,7 @@ h2. Proposed Solution
 
 We'll add a broadcast queue:
 
+bc.
     queue: "celerycast-$workeruuid"
     exchange: "celerycast"
     exchange_type: "fanout"  
@@ -14,6 +15,7 @@ We'll add a broadcast queue:
 
 Each worker is listening to this queue, when a message of the following format arrives:
 
+bc.
    {"revoke": "$task-uuid"}
 
 it saves this uuid as revoked, the mediator then skips this message if it ever gets popped off the queue.
