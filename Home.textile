@@ -1,9 +1,21 @@
 Welcome to the celery wiki!
 
+h1. Getting Involved
+
+* Discuss the framework at the "Express Google Group":http://groups.google.com/group/express-js
+* Post an issue or feature request at the "Issue Queue":http://github.com/visionmedia/express/issues
+* Follow "tjholowaychuk":http://twitter.com/tjholowaychuk on twitter to keep up to date
+* View the "Source":http://github.com/visionmedia/express
+
+
+h1. Development
 
 [[1.0.0 Roadmap]]
 [[Release cycle]]
+[[Release Procedure]]
+
+h2. Proposals
+
 [[Rewriting the periodic task service.]]
 [[Revoking Tasks]]
 [[Rewriting the AMQP routing options.]]
-[[Release Procedure]]
