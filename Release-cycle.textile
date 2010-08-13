@@ -1,14 +1,14 @@
 h1. Version numbers
 
-Version numbers consists of a major version, minor version and a release number.
-When the minor version is even, it's a stable release, when it's odd it's a development release.
+Celery is following the versioning semantics defined by "semver":http://semver.org
 
-* @0.8.0@
-** A stable release (minor is even)
-* @0.9.6@
-** A development release (minor is odd)
-* @1.0.1@
-** A stable release again.
+Version numbers consists of a major version, minor version and a release number.
+If the version is a development preview it will include an extra identifier string.
+
+* @2.0.2@
+** A stable release
+* @2.1.0a1@
+** A development release
 * @major.minor.release@
 ** Component breakdown
 
@@ -22,7 +22,15 @@ h2. Installing a development release by tag
 <code>
 git clone git://github.com/ask/celery.git
 cd celery
-git checkout v0.8.0
+git checkout v2.1.0a1
 python setup.py develop
+</code>
+</pre>
+
+or using tarballs:
+
+<pre>
+<code>
+pip install -U http://github.com/ask/celery/tarball/v2.1.0a1
 </code>
 </pre>
