@@ -1,3 +1,7 @@
+h2. Status
+
+Implemented in the @master@ branch, on track for 1.0.
+
 h2. Synopsis
 
 This is the design plan for implementing the ability to revoke a task that has been sent.
