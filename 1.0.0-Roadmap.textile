@@ -1,5 +1,6 @@
 This is the focus of the 1.0 release:
 
+* Homepage (need designer)
 * User-Guide Documentation
 * Tutorials
 * Test Coverage (mostly there)
