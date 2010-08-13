@@ -31,3 +31,5 @@ Please add your company/website to this list.
 * "Lawrence Journal-World":http://www.ljworld.com
 
 * "YippieMove":http://www.yippiemove.com
+
+* "Whiskey Media":http://www.whiskeymedia.com
