@@ -1,11 +1,10 @@
-
 h2. General goals
 
 * Homepage (need designer)
 * User-Guide Documentation
 * Tutorials
-* Test Coverage (mostly there)
-* Python 2.4 compatibility
+* -Test Coverage (mostly there)-
+* -Python 2.4 compatibility-
 
 h2. Feature Roadmap
 
