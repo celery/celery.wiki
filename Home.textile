@@ -6,3 +6,4 @@ Welcome to the celery wiki!
 [[Rewriting the periodic task service.]]
 [[Revoking Tasks]]
 [[Rewriting the AMQP routing options.]]
+[[Release Procedure]]
