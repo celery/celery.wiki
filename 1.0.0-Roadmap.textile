@@ -3,7 +3,7 @@ h2. Feature Roadmap
 h3. 1.2.0 (2010-07)
 
 * -Ensure Django MultiDB support.-
-* multiprocessing time limits
+* -multiprocessing time limits-
 * -multiprocessing accept callbacks (ack safety)-
 * -Remove Django Dependency (with necessary deprecations persisting into future releases)-
 * Always use AMQP to send result, but use backends to save at first fetch.
