@@ -45,3 +45,5 @@ Please add your company/website to this list.
 * "Rent A Car Now":http://www.rentacarnow.com
 
 * "PBS":http://www.pbs.org
+
+* "Skeedy":http://skeedy.com
