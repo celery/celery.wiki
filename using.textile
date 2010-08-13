@@ -57,3 +57,5 @@ Please add your company/website to this list.
 * "PolicyStat":http://policystat.com/
 
 * "Mozilla Add-ons":https://addons.mozilla.org/
+
+* "Munin Exchange":http://exchange.munin-monitoring.org/
