@@ -1,0 +1,8 @@
+This is the focus of the 1.0 release:
+
+* User-Guide Documentation
+* Tutorials
+* Test Coverage (mostly there)
+* multiprocessing time limits
+* multiprocessing accept callbacks (ack safety)
+* QOS prefetch count
