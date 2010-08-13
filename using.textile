@@ -47,3 +47,5 @@ Please add your company/website to this list.
 * "PBS":http://www.pbs.org
 
 * "Skeedy":http://skeedy.com
+
+* "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
