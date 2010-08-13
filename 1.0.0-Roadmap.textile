@@ -1,4 +1,3 @@
-
 h2. Feature Roadmap
 
 h3. -0.9.0- -(2009-11)-
@@ -14,7 +13,7 @@ h3. 1.0.0 (2010-02-10)
 * -Save TaskSet (bradjasper/save_taskset)-
 
 
-h3. 1.2.0 (2010-03)
+h3. 1.2.0 (2010-04)
 
 * Ensure Django MultiDB support.
 * multiprocessing time limits
