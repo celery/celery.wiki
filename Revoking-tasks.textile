@@ -11,7 +11,7 @@ h2. Proposed Solution
 
 We'll add a broadcast queue:
 
-bc. queue: "celerycast-$workeruuid"
+bc. queue: "celerycast"
 exchange: "celerycast"
 exchange_type: "fanout"  
 binding_key: ""
