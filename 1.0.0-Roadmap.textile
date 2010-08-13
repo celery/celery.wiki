@@ -11,3 +11,4 @@ h3. 1.2.0 (2010-07)
 h2. Not on the roadmap, but may be included.
 * ChainTask (siwu)
 * ResumeableTaskSet (jkozera)
+* ProgressTask (nvie)
