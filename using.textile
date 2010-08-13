@@ -24,7 +24,7 @@ Please add your company/website to this list.
 
 * "Opera Software":http://opera.com
 
-* "Stacked News":http://stacked.in
+* "Stacked.in News":http://stacked.in
 
 * "Domain51":http://domain51.com
 
