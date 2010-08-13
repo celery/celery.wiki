@@ -53,3 +53,5 @@ Please add your company/website to this list.
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
 
 * "DataMarket":http://datamarket.com/
+
+* "PolicyStat":http://policystat.com/
