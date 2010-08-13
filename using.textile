@@ -35,3 +35,5 @@ Please add your company/website to this list.
 * "Storybird":http://storybird.com
 
 * "NewsBlur":http://www.newsblur.com
+
+* "Whiskey Media":http://www.whiskeymedia.com
