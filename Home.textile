@@ -69,6 +69,8 @@ Please add your company/website to this list.
 
 * "Munin Exchange":http://exchange.munin-monitoring.org/
 
+* "DUO Interactive":http://duointeractive.com/
+
 h1. Development
 
 [[Roadmap]]
