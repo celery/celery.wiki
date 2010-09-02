@@ -71,6 +71,11 @@ Please add your company/website to this list.
 
 * "DUO Interactive":http://duointeractive.com/
 
+* "NestSeekers International":http://www.nestseekers.com/
+
+* "Crucial":http://crucial-systems.com/
+
+
 h1. Development
 
 [[Roadmap]]
