@@ -75,6 +75,8 @@ Please add your company/website to this list.
 
 * "Crucial":http://crucial-systems.com/
 
+* "Liquidus":http://www.liquidustech.com
+
 
 h1. Development
 
