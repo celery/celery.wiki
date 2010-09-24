@@ -17,7 +17,7 @@ that extends the functionality of Celery, please add it to this list.
 
 * "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
 
-* "django-projector":http://www.django-projector.com by lukaszb - Project management with repositories support written as Django app.
+* "django-projector":http://www.django-projector.org by lukaszb - Project management with repositories support written as Django app.
 
 h1. Companies/websites using Celery
 
