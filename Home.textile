@@ -1,11 +1,13 @@
-h1. Getting Involved
+h1. Celery Wiki
+
+h2. Getting Involved
 
 * Discuss the framework at the "Celery mailing list":http://groups.google.com/group/celery-users
 * Post an issue or feature request at the "Issue Tracker":http://github.com/ask/celery/issues
 * Follow "asksol":http://twitter.com/asksol on twitter to keep up to date
 * View the "Source":http://github.com/ask/celery
 
-h1. Projects / Applications using/for Celery.
+h2. Projects / Applications using/for Celery.
 
 If you have a project or application using Celery, or if you have something
 that extends the functionality of Celery, please add it to this list.
@@ -25,7 +27,7 @@ that extends the functionality of Celery, please add it to this list.
 * "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
 
 
-h1. Companies/websites using Celery
+h2. Companies/websites using Celery
 
 Please add your company/website to this list.
 
@@ -80,13 +82,13 @@ Please add your company/website to this list.
 * "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
 
 
-h1. Development
+h2. Development
 
 [[Roadmap]]
 [[Release cycle]]
 [[Release Procedure]]
 
-h2. Proposals
+h3. Proposals
 
 [[Rewriting the periodic task service.]]
 [[Revoking Tasks]]
