@@ -77,6 +77,8 @@ Please add your company/website to this list.
 
 * "Liquidus":http://www.liquidustech.com
 
+* "Nokia Siemens Networks":www.nokiasiemensnetworks.com/
+
 
 h1. Development
 
