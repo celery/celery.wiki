@@ -7,8 +7,6 @@ that extends the functionality of Celery, please add it to this list.
 
 * "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
 
-* "celery-pylons":http://bitbucket.org/ianschenck/celery-pylons/ by ianschenck — pylons config loader and paster commands for Celery.
-
 * "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
 
 * "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
@@ -19,6 +17,7 @@ that extends the functionality of Celery, please add it to this list.
 
 * "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
 
+* "django-projector":http://www.django-projector.com by lukaszb - Project management with repositories support written as Django app.
 
 h1. Companies/websites using Celery
 
@@ -35,8 +34,6 @@ Please add your company/website to this list.
 * "Mahalo":http://www.mahalo.com
 
 * "Lawrence Journal-World":http://www.ljworld.com
-
-* "Mixcloud":http://www.mixcloud.com
 
 * "YippieMove":http://www.yippiemove.com
 
