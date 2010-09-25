@@ -19,6 +19,8 @@ that extends the functionality of Celery, please add it to this list.
 
 * "django-projector":http://www.django-projector.org by lukaszb - Project management with repositories support written as Django app.
 
+* "hg-app":http://bitbucket.org/marcinkuzminski/hg-app/overview by marcinkuzminski - Mercurial repositories management build on top of pylons.
+
 h1. Companies/websites using Celery
 
 Please add your company/website to this list.
