@@ -1,9 +1,4 @@
-
 h2. 2.1.0 (TBA)
-
-* Option to use "Kombu":kombu instead of Carrot (http://ask.github.com/kombu)
-
-[kombu]http://ask.github.com/kombu/
 
 * multiprocessing stability: Include Ask's patch for "Python Issue 9205":Py9205
 
@@ -35,3 +30,11 @@ where the schedule can be modified in the Django admin interface.
     }
 </code>
 </pre>
+
+h2. 2.2.0 (TBA)
+
+* Option to use "Kombu":kombu instead of Carrot (http://ask.github.com/kombu)
+
+[kombu]http://ask.github.com/kombu/
+
+* App refactor: http://celeryq.org/docs/internals/app-refactor-overview.html
