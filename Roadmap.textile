@@ -9,3 +9,19 @@ h2. 2.2.0 (TBA)
 * Eventlet pool
 
 * Per task time limits
+
+h3. Apps
+
+Celery is now an application that can be instantiated.
+
+* The Django API won't change.
+
+* Flask will use apps from the start (as it closely resembles
+  the architecture of flask already)
+
+* Pylons users.  Unknown at this point, but the pylons-celery application
+  can definitely take advantage of apps.
+
+* Other users (default loader) can migrate to apps if needed.
+
+* Tutorials and user guide will be rewritten to use apps
