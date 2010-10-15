@@ -64,3 +64,5 @@ Please add your company/website to this list.
 * "Mozilla Add-ons":https://addons.mozilla.org/
 
 * "Munin Exchange":http://exchange.munin-monitoring.org/
+
+* "Cantemo":http://cantemo.com/
