@@ -84,6 +84,8 @@ Please add your company/website to this list.
 
 * "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
 
+* "Metaname":http://www.metaname.co.nz/
+
 
 h2. Development
 
