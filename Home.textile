@@ -30,6 +30,8 @@ that extends the functionality of Celery, please add it to this list.
 
 * "TyphoonAE":http://typhoonae.googlecode.com by Tobias Rodäbel - Alternative serving environment to run Google App Engine Python applications.
 
+* "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
+
 h2. Companies/websites using Celery
 
 Please add your company/website to this list.
