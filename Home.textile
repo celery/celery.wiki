@@ -36,6 +36,8 @@ h2. Companies/websites using Celery
 
 Please add your company/website to this list.
 
+* "AOL/StudioNow":http://studionow.com/
+
 * "Opera Software":http://opera.com
 
 * "Stacked.in News":http://stacked.in
