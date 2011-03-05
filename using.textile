@@ -70,3 +70,5 @@ Please add your company/website to this list.
 * "Cantemo":http://cantemo.com/
 
 * "Jamendo":http://jamendo.com/
+
+* "Expert.io":http://expert.io/
