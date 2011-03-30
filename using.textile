@@ -3,72 +3,42 @@ h1. Projects / Applications using/for Celery.
 If you have a project or application using Celery, or if you have something
 that extends the functionality of Celery, please add it to this list.
 
-* "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
-
 * "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
-
-* "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
-
-* "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
-
-* "mixpanel-celery":http://github.com/winhamwr/mixpanel-celery by winhamwr — Asynchronous event tracking for Mixpanel using Celery.
-
-* "durian":http://github.com/ask/durian by ask — Webhooks for Django.
-
 * "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
-
+* "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
 * "django-projector":http://www.django-projector.org by lukaszb - Project management with repositories support written as Django app.
-
+* "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
+* "durian":http://github.com/ask/durian by ask — Webhooks for Django.
 * "hg-app":http://bitbucket.org/marcinkuzminski/hg-app/overview by marcinkuzminski - Mercurial repositories management build on top of pylons.
+* "mixpanel-celery":http://github.com/winhamwr/mixpanel-celery by winhamwr — Asynchronous event tracking for Mixpanel using Celery.
+* "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
 
 h1. Companies/websites using Celery
 
 Please add your company/website to this list.
 
-* "Opera Software":http://opera.com
-
-* "Stacked.in News":http://stacked.in
-
-* "Domain51":http://domain51.com
-
-* "Mixcloud":http://www.mixcloud.com
-
-* "MyNews":http://www.mynews.es
-
-* "Mahalo":http://www.mahalo.com
-
-* "Lawrence Journal-World":http://www.ljworld.com
-
-* "YippieMove":http://www.yippiemove.com
-
-* "Storybird":http://storybird.com
-
-* "NewsBlur":http://www.newsblur.com
-
-* "Whiskey Media":http://www.whiskeymedia.com
-
-* "MetaMetrics":http://engagingenglish.com
-
-* "Rent A Car Now":http://www.rentacarnow.com
-
-* "PBS":http://www.pbs.org
-
-* "Skeedy":http://skeedy.com
-
-* "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
-
-* "Howsthe.com Website Monitoring":http://www.howsthe.com
-
-* "DataMarket":http://datamarket.com/
-
-* "PolicyStat":http://policystat.com/
-
-* "Mozilla Add-ons":https://addons.mozilla.org/
-
-* "Munin Exchange":http://exchange.munin-monitoring.org/
-
 * "Cantemo":http://cantemo.com/
-
-* "Jamendo":http://jamendo.com/
-
+* "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
+* "DataMarket":http://datamarket.com/
+* "Domain51":http://domain51.com
 * "Expert.io":http://expert.io/
+* "Howsthe.com Website Monitoring":http://www.howsthe.com
+* "Jamendo":http://jamendo.com/
+* "Lawrence Journal-World":http://www.ljworld.com
+* "Mahalo":http://www.mahalo.com
+* "MetaMetrics":http://engagingenglish.com
+* "Mixcloud":http://www.mixcloud.com
+* "Mozilla Add-ons":https://addons.mozilla.org/
+* "Munin Exchange":http://exchange.munin-monitoring.org/
+* "MyNews":http://www.mynews.es
+* "NewsBlur":http://www.newsblur.com
+* "Opera Software":http://opera.com
+* "PBS":http://www.pbs.org
+* "PolicyStat":http://policystat.com/
+* "Rent A Car Now":http://www.rentacarnow.com
+* "Skeedy":http://skeedy.com
+* "Stacked.in News":http://stacked.in
+* "Storybird":http://storybird.com
+* "Whiskey Media":http://www.whiskeymedia.com
+* "Yipit":http://yipit.com
+* "YippieMove":http://www.yippiemove.com
