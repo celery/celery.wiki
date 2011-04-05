@@ -90,6 +90,7 @@ Please add your company/website to this list.
 
 * "Metaname":http://www.metaname.co.nz/
 
+* "Readability":https://www.readability.com/
 
 h2. Development
 
