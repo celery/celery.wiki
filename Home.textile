@@ -18,11 +18,10 @@ that extends the functionality of Celery, please add it to this list.
 * "django-projector":http://www.django-projector.org by lukaszb - Project management with repositories support written as Django app.
 * "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
 * "durian":http://github.com/ask/durian by ask — Webhooks for Django.
-* "hg-app":http://bitbucket.org/marcinkuzminski/hg-app/overview by marcinkuzminski - Mercurial repositories management build on top of pylons.
+* "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
 * "mixpanel-celery":http://github.com/winhamwr/mixpanel-celery by winhamwr — Asynchronous event tracking for Mixpanel using Celery.
 * "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
 * "TyphoonAE":http://typhoonae.googlecode.com by Tobias Rodäbel - Alternative serving environment to run Google App Engine Python applications.
-* "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
 
 h2. Companies/websites using Celery
 
