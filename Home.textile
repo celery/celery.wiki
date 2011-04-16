@@ -54,7 +54,7 @@ Please add your company/website to this list.
 * "PBS":http://www.pbs.org
 * "PolicyStat":http://policystat.com/
 * "Readability":https://www.readability.com/
-* "Redbeacon":https://www.redbeacon.com/
+* "Redbeacon":http://www.redbeacon.com/
 * "Rent A Car Now":http://www.rentacarnow.com
 * "Skeedy":http://skeedy.com
 * "Stacked.in News":http://stacked.in
