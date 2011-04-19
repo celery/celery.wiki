@@ -29,6 +29,7 @@ Please add your company/website to this list.
 
 * "AOL/StudioNow":http://studionow.com/
 * "Cantemo":http://cantemo.com/
+* "Captureshot":http://captureshot.com
 * "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
 * "Convore":http://convore.com
 * "Crucial":http://crucial-systems.com/
