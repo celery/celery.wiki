@@ -27,8 +27,8 @@ h2. Companies/websites using Celery
 
 Please add your company/website to this list.
 
+* "AddRoll":http://adroll.com/
 * "AOL/StudioNow":http://studionow.com/
-* "AdRoll":http://adroll.com/
 * "Cantemo":http://cantemo.com/
 * "Captureshot":http://captureshot.com
 * "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
