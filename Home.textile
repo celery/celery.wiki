@@ -58,9 +58,11 @@ Please add your company/website to this list.
 * "Readability":https://www.readability.com/
 * "Redbeacon":http://www.redbeacon.com/
 * "Rent A Car Now":http://www.rentacarnow.com
+* "Revolution Systems": http://www.revsys.com
 * "Skeedy":http://skeedy.com
 * "Stacked.in News":http://stacked.in
 * "Storybird":http://storybird.com
+* "StoryMarket":http://www.storymarket.com/
 * "Whiskey Media":http://www.whiskeymedia.com
 * "Yipit":http://yipit.com
 * "YippieMove":http://www.yippiemove.com
