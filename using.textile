@@ -6,4 +6,4 @@ that extends the functionality of Celery, please add it to this list.
 
 
 This list has been moved to the wiki index page:
-https://github.com/ask/celery/wiki/
+"https://github.com/ask/celery/wiki/":https://github.com/ask/celery/wiki/
