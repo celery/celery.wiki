@@ -51,6 +51,7 @@ Please add your company/website to this list.
 * "Mozilla Add-ons":https://addons.mozilla.org/
 * "Munin Exchange":http://exchange.munin-monitoring.org/
 * "MyNews":http://www.mynews.es
+* "Needle":http://www.needle.com/
 * "NestSeekers International":http://www.nestseekers.com/
 * "NewsBlur":http://www.newsblur.com
 * "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
@@ -65,10 +66,11 @@ Please add your company/website to this list.
 * "Stacked.in News":http://stacked.in
 * "Storybird":http://storybird.com
 * "StoryMarket":http://www.storymarket.com/
+* "StreetVoice":http://streetvoice.com/
 * "Whiskey Media":http://www.whiskeymedia.com
 * "Yipit":http://yipit.com
 * "YippieMove":http://www.yippiemove.com
-* "StreetVoice":http://streetvoice.com/
+
 
 h2. Development
 
