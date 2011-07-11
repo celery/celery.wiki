@@ -66,7 +66,7 @@ Please add your company/website to this list.
 * "Stacked.in News":http://stacked.in
 * "Storybird":http://storybird.com
 * "StoryMarket":http://www.storymarket.com/
-* "Street Drama \(Facebook Game\)":http://apps.facebook.com/street_drama/
+* "Street Drama (Facebook Game)":http://apps.facebook.com/street_drama/
 * "StreetVoice":http://streetvoice.com/
 * "Whiskey Media":http://www.whiskeymedia.com
 * "Yipit":http://yipit.com
