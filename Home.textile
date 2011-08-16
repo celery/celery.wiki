@@ -69,6 +69,7 @@ Please add your company/website to this list.
 * "StoryMarket":http://www.storymarket.com/
 * "Street Drama (Facebook Game)":http://apps.facebook.com/street_drama/
 * "StreetVoice":http://streetvoice.com/
+* "TestFlight":http://testflightapp.com/
 * "Top Stats (Facebook App)":http://apps.facebook.com/topstats/
 * "What an App!":http://whatanapp.com/
 * "Whiskey Media":http://www.whiskeymedia.com
