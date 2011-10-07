@@ -35,7 +35,7 @@ Please add your company/website to this list.
 * "Captureshot":http://captureshot.com
 * "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
 * "Convore":http://convore.com
-* "Crowdbooster": http:crowdbooster.com/
+* "Crowdbooster":http:crowdbooster.com/
 * "Crucial":http://crucial-systems.com/
 * "DataMarket":http://datamarket.com/
 * "Domain51":http://domain51.com
