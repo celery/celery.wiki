@@ -43,6 +43,7 @@ Please add your company/website to this list.
 * "Expert.io":http://expert.io/
 * "ex.fm":http://ex.fm/
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
+* "HUB Publishers":http://www.hub.nl
 * "Jamendo":http://jamendo.com/
 * "Lawrence Journal-World":http://www.ljworld.com
 * "Liquidus":http://www.liquidustech.com
