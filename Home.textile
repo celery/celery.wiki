@@ -75,6 +75,7 @@ Please add your company/website to this list.
 * "Top Stats (Facebook App)":http://apps.facebook.com/topstats/
 * "Votizen":https://www.votizen.com/
 * "What an App!":http://whatanapp.com/
+* "Wildfish":http://wildfish.com/
 * "Whiskey Media":http://www.whiskeymedia.com
 * "Yipit":http://yipit.com
 * "YippieMove":http://www.yippiemove.com
