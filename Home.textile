@@ -79,6 +79,7 @@ Please add your company/website to this list.
 * "Wildfish":http://wildfish.com/
 * "Yipit":http://yipit.com
 * "YippieMove":http://www.yippiemove.com
+* "Zazna.com":http://zazna.com
 
 
 h2. Development
