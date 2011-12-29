@@ -73,6 +73,7 @@ Please add your company/website to this list.
 * "StreetVoice":http://streetvoice.com/
 * "TestFlight":http://testflightapp.com/
 * "Top Stats (Facebook App)":http://apps.facebook.com/topstats/
+* "Topics.io":http://topics.io
 * "Votizen":https://www.votizen.com/
 * "What an App!":http://whatanapp.com/
 * "Whiskey Media":http://www.whiskeymedia.com
