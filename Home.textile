@@ -23,6 +23,7 @@ that extends the functionality of Celery, please add it to this list.
 * "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
 * "TyphoonAE":http://typhoonae.googlecode.com by Tobias Rodäbel - Alternative serving environment to run Google App Engine Python applications.
 * "365Video":http://www.cobalys.com/365video/index.html by Cobalys - Video Blogging Platform based on Django, Celery and FFMpeg. Released under GPLv3.
+* "sea-cucumber":https://github.com/duointeractive/sea-cucumber - A celery-backed Django email backend that sends emails via Amazon Simple Email Service (SES).
 
 h2. Companies/websites using Celery
 
