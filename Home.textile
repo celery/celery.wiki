@@ -50,6 +50,7 @@ Please add your company/website to this list.
 * "Lawrence Journal-World":http://www.ljworld.com
 * "Liquidus":http://www.liquidustech.com
 * "Mahalo":http://www.mahalo.com
+* "Maishoku":https://www.maishoku.com
 * "MetaMetrics":http://engagingenglish.com
 * "Metaname":http://www.metaname.co.nz/
 * "MindSnacks":http://www.mindsnacks.com/
