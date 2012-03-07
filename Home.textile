@@ -66,6 +66,7 @@ Please add your company/website to this list.
 * "PBS":http://www.pbs.org
 * "PolicyStat":http://policystat.com/
 * "Priceonomics Price Guides":http://priceonomics.com/
+* "Quote Roller":http://quoteroller.com/
 * "Readability":https://www.readability.com/
 * "Redbeacon":http://www.redbeacon.com/
 * "Rent A Car Now":http://www.rentacarnow.com
