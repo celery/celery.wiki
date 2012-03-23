@@ -49,6 +49,7 @@ Please add your company/website to this list.
 * "Jamendo":http://jamendo.com/
 * "Jibe":http://www.jibecompany.com/
 * "Lawrence Journal-World":http://www.ljworld.com
+* "Leftronic":https://www.leftronic.com
 * "Liquidus":http://www.liquidustech.com
 * "Mahalo":http://www.mahalo.com
 * "Maishoku":https://www.maishoku.com
