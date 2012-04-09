@@ -60,6 +60,7 @@ Please add your company/website to this list.
 * "Mozilla Add-ons":https://addons.mozilla.org/
 * "Munin Exchange":http://exchange.munin-monitoring.org/
 * "MyNews":http://www.mynews.es
+* "MyVR":http://www.myvr.com/
 * "Needle":http://www.needle.com/
 * "NestSeekers International":http://www.nestseekers.com/
 * "NewsBlur":http://www.newsblur.com
