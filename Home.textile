@@ -62,6 +62,7 @@ Please add your company/website to this list.
 * "Munin Exchange":http://exchange.munin-monitoring.org/
 * "MyNews":http://www.mynews.es
 * "MyVR":http://www.myvr.com/
+* "NewsCred":http://www.newscred.com/
 * "Needle":http://www.needle.com/
 * "NestSeekers International":http://www.nestseekers.com/
 * "NewsBlur":http://www.newsblur.com
