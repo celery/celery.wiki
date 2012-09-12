@@ -69,6 +69,7 @@ Please add your company/website to this list.
 * "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
 * "Opera Software":http://opera.com
 * "PBS":http://www.pbs.org
+* "Podio":https://podio.com/
 * "PolicyStat":http://policystat.com/
 * "Priceonomics Price Guides":http://priceonomics.com/
 * "Quote Roller":http://quoteroller.com/
