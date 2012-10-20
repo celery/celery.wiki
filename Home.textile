@@ -72,6 +72,7 @@ Please add your company/website to this list.
 * "Podio":https://podio.com/
 * "PolicyStat":http://policystat.com/
 * "Priceonomics Price Guides":http://priceonomics.com/
+* "Prontotype":http://prontotype.us/
 * "Quote Roller":http://quoteroller.com/
 * "Readability":https://www.readability.com/
 * "Redbeacon":http://www.redbeacon.com/
