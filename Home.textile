@@ -70,6 +70,7 @@ Please add your company/website to this list.
 * "NewsBlur":http://www.newsblur.com
 * "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
 * "Opera Software":http://opera.com
+* "OneReceipt":http://www.onereceipt.com/
 * "PBS":http://www.pbs.org
 * "Podio":https://podio.com/
 * "PolicyStat":http://policystat.com/
