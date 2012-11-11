@@ -47,6 +47,7 @@ Please add your company/website to this list.
 * "ex.fm":http://ex.fm/
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
 * "HUB Publishers":http://www.hub.nl
+* "iDoneThis":http://idonethis.com
 * "Jamendo":http://jamendo.com/
 * "Jibe":http://www.jibecompany.com/
 * "Lawrence Journal-World":http://www.ljworld.com
