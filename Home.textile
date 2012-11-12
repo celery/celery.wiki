@@ -30,6 +30,7 @@ h2. Companies/websites using Celery
 Please add your company/website to this list.
 
 * "AdRoll":http://adroll.com/
+* "AdStack":http://adstack.com/
 * "AOL/StudioNow":http://studionow.com/
 * "Archfinch":http://archfinch.com/
 * "Cantemo":http://cantemo.com/
