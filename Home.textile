@@ -33,6 +33,7 @@ Please add your company/website to this list.
 * "AdStack":http://adstack.com/
 * "AOL/StudioNow":http://studionow.com/
 * "Archfinch":http://archfinch.com/
+* "Buruki":http://buruki.ru/
 * "Cantemo":http://cantemo.com/
 * "Captureshot":http://captureshot.com
 * "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
