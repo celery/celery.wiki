@@ -63,6 +63,7 @@ Please add your company/website to this list.
 * "Metaname":http://www.metaname.co.nz/
 * "MindSnacks":http://www.mindsnacks.com/
 * "Mixcloud":http://www.mixcloud.com
+* "MosaicHUB":https://www.mosaichub.com
 * "Mozilla Add-ons":https://addons.mozilla.org/
 * "Munin Exchange":http://exchange.munin-monitoring.org/
 * "MyNews":http://www.mynews.es
