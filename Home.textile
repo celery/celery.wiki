@@ -86,6 +86,7 @@ Please add your company/website to this list.
 * "Rent A Car Now":http://www.rentacarnow.com
 * "Revolution Systems":http://www.revsys.com
 * "Skeedy":http://skeedy.com
+* "Smore":http://www.smore.com
 * "Stacked.in News":http://stacked.in
 * "Storybird":http://storybird.com
 * "StoryMarket":http://www.storymarket.com/
