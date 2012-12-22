@@ -49,6 +49,7 @@ Please add your company/website to this list.
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
 * "HUB Publishers":http://www.hub.nl
 * "iDoneThis":http://idonethis.com
+ * "infinigongroup":http://infinigongroup.com 
 * "Jamendo":http://jamendo.com/
 * "Jibe":http://www.jibecompany.com/
 * "Lawrence Journal-World":http://www.ljworld.com
