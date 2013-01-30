@@ -43,10 +43,11 @@ Please add your company/website to this list.
 * "DataMarket":http://datamarket.com/
 * "Domain51":http://domain51.com
 * "DUO Interactive":http://duointeractive.com/
-* "G Adventures":http://www.gadventures.com
+* "edelight GmbH":http://www.edelight-group.com/
 * "Enter Concursos":http://www.enterconcursos.com.br
 * "Expert.io":http://expert.io/
 * "ex.fm":http://ex.fm/
+* "G Adventures":http://www.gadventures.com
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
 * "HUB Publishers":http://www.hub.nl
 * "iDoneThis":http://idonethis.com
