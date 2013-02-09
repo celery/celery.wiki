@@ -11,7 +11,7 @@ h2. Projects / Applications using/for Celery.
 
 If you have a project or application using Celery, or if you have something
 that extends the functionality of Celery, please add it to this list.
-
+* "AppScale":http://appscale.com by Raj Chohan - Implements Google App Engine TaskQueue API.
 * "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
 * "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
 * "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
