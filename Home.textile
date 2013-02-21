@@ -69,6 +69,7 @@ Please add your company/website to this list.
 * "Mixcloud":http://www.mixcloud.com
 * "MosaicHUB":http://www.mosaichub.com
 * "Mozilla Add-ons":https://addons.mozilla.org/
+* "ModeWalk":http://www.modewalk.com/
 * "Munin Exchange":http://exchange.munin-monitoring.org/
 * "MyNews":http://www.mynews.es
 * "MyVR":http://www.myvr.com/
