@@ -59,7 +59,7 @@ Please add your company/website to this list.
 * "Jibe":http://www.jibecompany.com/
 * "Lawrence Journal-World":http://www.ljworld.com
 * "Leftronic":https://www.leftronic.com
-* "Life Technologies (ION Torrent Server)":https://github.com/iontorrent/TS
+* "Life Technologies / ION Torrent":https://github.com/iontorrent/TS
 * "Liquidus":http://www.liquidustech.com
 * "Mahalo":http://www.mahalo.com
 * "Maishoku":https://www.maishoku.com
