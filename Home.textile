@@ -49,6 +49,7 @@ Please add your company/website to this list.
 * "edelight GmbH":http://www.edelight-group.com/
 * "Enter Concursos":http://www.enterconcursos.com.br
 * "Expert.io":http://expert.io/
+* "Errormator":http://errormator.com/
 * "ex.fm":http://ex.fm/
 * "G Adventures":http://www.gadventures.com
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
@@ -105,6 +106,7 @@ Please add your company/website to this list.
 * "Topics.io":http://topics.io
 * "Votizen":https://www.votizen.com/
 * "Wave Accounting":http://waveaccounting.com
+* "Webreactor":http://www.webreactor.eu/
 * "Wello":http://www.wello.co/
 * "What an App!":http://whatanapp.com/
 * "Whiskey Media":http://www.whiskeymedia.com
