@@ -52,6 +52,7 @@ Please add your company/website to this list.
 * "Errormator":http://errormator.com/
 * "ex.fm":http://ex.fm/
 * "G Adventures":http://www.gadventures.com
+* "gandi.net":http://www.gandi.net/
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
 * "HUB Publishers":http://www.hub.nl
 * "iDoneThis":http://idonethis.com
