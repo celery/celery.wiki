@@ -47,6 +47,7 @@ Please add your company/website to this list.
 * "Domain51":http://domain51.com
 * "DUO Interactive":http://duointeractive.com/
 * "edelight GmbH":http://www.edelight-group.com/
+* "Emerging Threats":http://emergingthreats.net/
 * "Enter Concursos":http://www.enterconcursos.com.br
 * "Expert.io":http://expert.io/
 * "Errormator":http://errormator.com/
