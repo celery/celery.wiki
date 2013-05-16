@@ -78,6 +78,7 @@ Please add your company/website to this list.
 * "Mozilla Add-ons":https://addons.mozilla.org/
 * "ModeWalk":http://www.modewalk.com/
 * "Munin Exchange":http://exchange.munin-monitoring.org/
+* "The Muse":http://www.themuse.com/
 * "MyNews":http://www.mynews.es
 * "MyVR":http://www.myvr.com/
 * "NewsCred":http://www.newscred.com/
