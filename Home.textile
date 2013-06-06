@@ -35,6 +35,7 @@ Please add your company/website to this list.
 * "AOL/StudioNow":http://studionow.com/
 * "AppScale Systems":http://appscale.com/
 * "Archfinch":http://archfinch.com/
+* "Benzinga":http://benzinga.com/
 * "Buruki":http://buruki.ru/
 * "Cantemo":http://cantemo.com/
 * "Captureshot":http://captureshot.com
@@ -69,6 +70,7 @@ Please add your company/website to this list.
 * "Mahalo":http://www.mahalo.com
 * "Maishoku":https://www.maishoku.com
 * "Markafoni":http://www.markafoni.com/
+* "Marketfy":http://marketfy.com
 * "MediaGoblin":http://mediagoblin.org
 * "MetaMetrics":http://engagingenglish.com
 * "Metaname":http://www.metaname.co.nz/
