@@ -92,6 +92,7 @@ Please add your company/website to this list.
 * "OneReceipt":http://www.onereceipt.com/
 * "PayPerks":http://www.payperks.com/
 * "PBS":http://www.pbs.org
+* "Percolate":http://percolate.com/
 * "Podio":https://podio.com/
 * "PolicyStat":http://policystat.com/
 * "Priceonomics Price Guides":http://priceonomics.com/
