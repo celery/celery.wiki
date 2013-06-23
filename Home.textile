@@ -113,6 +113,7 @@ Please add your company/website to this list.
 * "Top Stats (Facebook App)":http://apps.facebook.com/topstats/
 * "Topics.io":http://topics.io
 * "Votizen":https://www.votizen.com/
+* "Vsosisku.ru":http://vsosisku.ru
 * "Wave Accounting":http://waveaccounting.com
 * "Webreactor":http://www.webreactor.eu/
 * "Wello":http://www.wello.co/
@@ -123,7 +124,6 @@ Please add your company/website to this list.
 * "YippieMove":http://www.yippiemove.com
 * "Zapier.com":http://zapier.com/
 * "Zazna.com":http://zazna.com
-
 
 h2. Development
 
