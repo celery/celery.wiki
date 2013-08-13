@@ -100,7 +100,7 @@ Please add your company/website to this list.
 * "Priceonomics Price Guides":http://priceonomics.com/
 * "Prontotype":http://prontotype.us/
 * "Quote Roller":http://quoteroller.com/
-* "Radity":https://www.radity.com/
+* "Radity":http://www.radity.com/
 * "Readability":https://www.readability.com/
 * "Redbeacon":http://www.redbeacon.com/
 * "Rent A Car Now":http://www.rentacarnow.com
