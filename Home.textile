@@ -89,6 +89,7 @@ Please add your company/website to this list.
 * "Needle":http://www.needle.com/
 * "NestSeekers International":http://www.nestseekers.com/
 * "NewsBlur":http://www.newsblur.com
+* "Nextdoor":http://www.nextdoor.com
 * "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
 * "Opera Software":http://opera.com
 * "OneReceipt":http://www.onereceipt.com/
