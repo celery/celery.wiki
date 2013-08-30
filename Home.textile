@@ -41,6 +41,7 @@ Please add your company/website to this list.
 * "Cantemo":http://cantemo.com/
 * "Captureshot":http://captureshot.com
 * "CashStar":http://cashstar.com/
+* "Circa":http://cir.ca/
 * "Clevertim CRM":http://www.clevertim.com/
 * "Close.io":http://close.io/
 * "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
