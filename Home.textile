@@ -65,6 +65,7 @@ Please add your company/website to this list.
 * "iDoneThis":http://idonethis.com
 * "infinigongroup":http://infinigongroup.com 
 * "Jamendo":http://jamendo.com/
+* "Jana":http://www.jana.com
 * "Jibe":http://www.jibecompany.com/
 * "Lawrence Journal-World":http://www.ljworld.com
 * "Leftronic":https://www.leftronic.com
