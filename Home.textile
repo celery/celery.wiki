@@ -67,6 +67,7 @@ Please add your company/website to this list.
 * "Jamendo":http://jamendo.com/
 * "Jana":http://www.jana.com
 * "Jibe":http://www.jibecompany.com/
+* "LampNote":https://lampnote.com/
 * "Lawrence Journal-World":http://www.ljworld.com
 * "Leftronic":https://www.leftronic.com
 * "Life Technologies / ION Torrent":https://github.com/iontorrent/TS
