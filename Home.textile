@@ -15,7 +15,7 @@ that extends the functionality of Celery, please add it to this list.
 * "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
 * "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
 * "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
-* "django-projector":http://www.django-projector.org by lukaszb - Project management with repositories support written as Django app.
+* "django-projector":https://github.com/lukaszb/django-projector by lukaszb - Project management with repositories support written as Django app.
 * "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
 * "durian":http://github.com/ask/durian by ask — Webhooks for Django.
 * "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
