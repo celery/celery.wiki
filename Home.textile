@@ -56,7 +56,7 @@ Please add your company/website to this list.
 * "Emerging Threats":http://emergingthreats.net/
 * "Enter Concursos":http://www.enterconcursos.com.br
 * "Expert.io":http://expert.io/
-* "Erigones": http://www.erigones.com/
+* "Erigones":http://www.erigones.com/
 * "Errormator":http://errormator.com/
 * "ex.fm":http://ex.fm/
 * "G Adventures":http://www.gadventures.com
