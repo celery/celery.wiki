@@ -75,6 +75,7 @@ Please add your company/website to this list.
 * "Leftronic":https://www.leftronic.com
 * "Life Technologies / ION Torrent":https://github.com/iontorrent/TS
 * "Liquidus":http://www.liquidustech.com
+* "Lukum":http://lukum.org
 * "Mahalo":http://www.mahalo.com
 * "Maishoku":https://www.maishoku.com
 * "Markafoni":http://www.markafoni.com/
