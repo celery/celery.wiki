@@ -51,6 +51,7 @@ Please add your company/website to this list.
 * "Crucial":http://crucial-systems.com/
 * "DataMarket":http://datamarket.com/
 * "Domain51":http://domain51.com
+* "Dow Jones":http://dowjones.com
 * "DUO Interactive":http://duointeractive.com/
 * "edelight GmbH":http://www.edelight-group.com/
 * "Emerging Threats":http://emergingthreats.net/
