@@ -52,6 +52,7 @@ Please add your company/website to this list.
 * "Crowdbooster":http:crowdbooster.com/
 * "Crucial":http://crucial-systems.com/
 * "DataMarket":http://datamarket.com/
+* "DemandMedia":http://demandmedia.com
 * "Domain51":http://domain51.com
 * "Dow Jones":http://dowjones.com
 * "DUO Interactive":http://duointeractive.com/
