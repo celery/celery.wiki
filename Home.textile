@@ -146,6 +146,7 @@ Please add your company/website to this list.
 * "Wildfish":http://wildfish.com/
 * "Yipit":http://yipit.com
 * "YippieMove":http://www.yippiemove.com
+* "Yosilo.se":http://www.yosilo.se
 * "Zapier.com":http://zapier.com/
 * "Zazna.com":http://zazna.com
 
