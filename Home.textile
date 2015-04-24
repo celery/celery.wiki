@@ -107,6 +107,7 @@ Please add your company/website to this list.
 * "NewsBlur":http://www.newsblur.com
 * "Nextdoor":http://www.nextdoor.com
 * "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
+* "OpenLearning.com":http://www.openlearning.com/
 * "Opera Software":http://opera.com
 * "OneReceipt":http://www.onereceipt.com/
 * "PayPerks":http://www.payperks.com/
