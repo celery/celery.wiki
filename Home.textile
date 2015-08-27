@@ -112,7 +112,7 @@ Please add your company/website to this list.
 * "OpenLearning.com":http://www.openlearning.com/
 * "Opera Software":http://opera.com
 * "OneReceipt":http://www.onereceipt.com/
-* "OVH": https://www.ovh.com/
+* "OVH":https://www.ovh.com/
 * "PayPerks":http://www.payperks.com/
 * "PBS":http://www.pbs.org
 * "Percolate":http://percolate.com/
