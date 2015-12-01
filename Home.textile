@@ -52,6 +52,7 @@ Please add your company/website to this list.
 * "Cox Media Group Digital":http://cmgdigital.com/
 * "Crowdbooster":http:crowdbooster.com/
 * "Crucial":http://crucial-systems.com/
+* "Curata":http://curata.com/
 * "DataMarket":http://datamarket.com/
 * "DebateNirvana":http://debatenirvana.com/
 * "DemandMedia":http://demandmedia.com
