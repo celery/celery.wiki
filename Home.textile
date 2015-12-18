@@ -30,6 +30,7 @@ h2. Companies/websites using Celery
 
 Please add your company/website to this list.
 
+* "3Top":http://www.3top.com/
 * "AdRoll":http://adroll.com/
 * "AdStack":http://adstack.com/
 * "Airpim":http://airpim.com/
