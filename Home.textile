@@ -68,6 +68,7 @@ Please add your company/website to this list.
 * "Erigones":http://www.erigones.com/
 * "Errormator":http://errormator.com/
 * "ex.fm":http://ex.fm/
+* "Field Information Solutions":http://field.buzz/
 * "G Adventures":http://www.gadventures.com
 * "gandi.net":http://www.gandi.net/
 * "Globo.com":http://globo.com
