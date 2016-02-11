@@ -61,7 +61,7 @@ Please add your company/website to this list.
 * "Dow Jones":http://dowjones.com
 * "DUO Interactive":http://duointeractive.com/
 * "Earshot":http://www.earshotinc.com/
-* "Ebury": http://ebury.com/
+* "Ebury":http://ebury.com/
 * "edelight GmbH":http://www.edelight-group.com/
 * "Emerging Threats":http://emergingthreats.net/
 * "Enter Concursos":http://www.enterconcursos.com.br
