@@ -150,6 +150,7 @@ Please add your company/website to this list.
 * "Venmo":https://venmo.com
 * "Votizen":https://www.votizen.com/
 * "Vsosisku.ru":http://vsosisku.ru
+* "WakaTime":https://wakatime.com
 * "Wave Accounting":http://waveaccounting.com
 * "Webreactor":http://www.webreactor.eu/
 * "Wello":http://www.wello.co/
