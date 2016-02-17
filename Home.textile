@@ -147,6 +147,7 @@ Please add your company/website to this list.
 * "TestFlight":http://testflightapp.com/
 * "Top Stats (Facebook App)":http://apps.facebook.com/topstats/
 * "Topics.io":http://topics.io
+* "TongDun Anti-Fraud Service":https://www.tongdun.cn
 * "Venmo":https://venmo.com
 * "Votizen":https://www.votizen.com/
 * "Vsosisku.ru":http://vsosisku.ru
@@ -162,7 +163,6 @@ Please add your company/website to this list.
 * "Yosilo.se":http://www.yosilo.se
 * "Zapier.com":http://zapier.com/
 * "Zazna.com":http://zazna.com
-* "TongDun Anti-Fraud Service":https://www.tongdun.cn
 
 h2. Development
 
