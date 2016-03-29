@@ -36,7 +36,6 @@ By default all tasks are sent to the @default@ queue with routing key @tasks.tas
 
 <pre>
 <code>
-
 CELERY_DEFAULT_QUEUE = "default"
 CELERY_DEFAULT_EXCHANGE = "tasks"
 CELERY_DEFAULT_EXCHANGE_TYPE = "topic"
@@ -50,7 +49,5 @@ CELERY_QUEUES = {
         "binding_key": "feeds.#",
     },
 }
-
-
 </code>
 </pre>
