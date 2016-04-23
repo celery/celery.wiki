@@ -83,6 +83,7 @@ Please add your company/website to this list.
 * "Jamendo":http://jamendo.com/
 * "Jana":http://www.jana.com
 * "Jibe":http://www.jibecompany.com/
+* "Jusbrasil":http://www.jusbrasil.com.br/
 * "Kazoova":https://www.kazoova.com/
 * "LampNote":https://lampnote.com/
 * "Lawrence Journal-World":http://www.ljworld.com
