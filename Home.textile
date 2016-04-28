@@ -21,6 +21,7 @@ that extends the functionality of Celery, please add it to this list.
 * "errand-boy":https://github.com/greyside/errand-boy — A memory-conscious alternative to os.fork() and subprocess.Popen() when using async workers.
 * "mixpanel-celery":http://github.com/winhamwr/mixpanel-celery by winhamwr — Asynchronous event tracking for Mixpanel using Celery.
 * "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
+* "Pulp": http://www.pulpproject.org/ -- a platform for managing repositories of content, such as software packages, and making it available to a large numbers of consumers.
 * "Redash":http://redash.io -- a great Business Intelligence tool
 * "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
 * "TyphoonAE":http://typhoonae.googlecode.com by Tobias Rodäbel - Alternative serving environment to run Google App Engine Python applications.
