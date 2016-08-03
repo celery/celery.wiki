@@ -154,6 +154,7 @@ Please add your company/website to this list.
 * "Top Stats (Facebook App)":http://apps.facebook.com/topstats/
 * "Topics.io":http://topics.io
 * "TongDun Anti-Fraud Service":https://www.tongdun.cn
+* "Two Scoops Academy":https://twoscoops.academy
 * "Venmo":https://venmo.com
 * "Votizen":https://www.votizen.com/
 * "Vsosisku.ru":http://vsosisku.ru
