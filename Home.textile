@@ -78,6 +78,7 @@ Please add your company/website to this list.
 * "Globo.com":http://globo.com
 * "Glow":http://thisisglow.com
 * "Harvest Digital Agriculture":http://www.harvest-postproduction.com
+* "Hive":http://www.hive.co
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
 * "HUB Publishers":http://www.hub.nl
 * "iDoneThis":http://idonethis.com
