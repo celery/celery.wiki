@@ -24,6 +24,7 @@ that extends the functionality of Celery, please add it to this list.
 * "Pulp":http://www.pulpproject.org/ -- a platform for managing repositories of content, such as software packages, and making it available to a large numbers of consumers.
 * "Redash":http://redash.io -- a great Business Intelligence tool
 * "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
+* "STARS":http://stars.aashe.org -- Sustainability Tracking, Assessment & Rating System
 * "TyphoonAE":http://typhoonae.googlecode.com by Tobias Rodäbel - Alternative serving environment to run Google App Engine Python applications.
 * "365Video":http://www.cobalys.com/365video/index.html by Cobalys - Video Blogging Platform based on Django, Celery and FFMpeg. Released under GPLv3.
 * "sea-cucumber":https://github.com/duointeractive/sea-cucumber - A celery-backed Django email backend that sends emails via Amazon Simple Email Service (SES).
@@ -41,6 +42,7 @@ Please add your company/website to this list.
 * "Appazur Solutions":http://www.appazur.com/
 * "AppScale Systems":http://appscale.com/
 * "Archfinch":http://archfinch.com/
+* "Association for the Advancement of Sustainability in Higher Education":http://www.aashe.org/
 * "Benzinga":http://benzinga.com/
 * "BigBasket":http://bigbasket.com/
 * "Borsala":http://borsala.com/
