@@ -159,6 +159,7 @@ Please add your company/website to this list.
 * "Topics.io":http://topics.io
 * "TongDun Anti-Fraud Service":https://www.tongdun.cn
 * "Two Scoops Academy":https://twoscoops.academy
+* "Uber":https://www.uber.com
 * "Venmo":https://venmo.com
 * "Votizen":https://www.votizen.com/
 * "Vsosisku.ru":http://vsosisku.ru
