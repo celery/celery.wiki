@@ -136,7 +136,7 @@ Please add your company/website to this list.
 * "PolicyStat":http://policystat.com/
 * "Priceonomics Price Guides":http://priceonomics.com/
 * "Prontotype":http://prontotype.us/
-* "PRX.co": https://www.prx.co
+* "PRX.co":https://www.prx.co
 * "Quintia":http://www.quintia.com/
 * "Quote Roller":http://quoteroller.com/
 * "Radity":http://www.radity.com/
