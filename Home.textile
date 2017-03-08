@@ -81,6 +81,7 @@ Please add your company/website to this list.
 * "gandi.net":http://www.gandi.net/
 * "Globo.com":http://globo.com
 * "Glow":http://thisisglow.com
+* "Gro Intelligence":http://www.gro-intelligence.com
 * "Harvest Digital Agriculture":http://www.harvest-postproduction.com
 * "Hive":http://www.hive.co
 * "Howsthe.com Website Monitoring":http://www.howsthe.com
