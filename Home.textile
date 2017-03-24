@@ -43,6 +43,7 @@ Please add your company/website to this list.
 * "AppScale Systems":http://appscale.com/
 * "Archfinch":http://archfinch.com/
 * "Association for the Advancement of Sustainability in Higher Education":http://www.aashe.org/
+* "Autosprite":https://autosprite.ru/
 * "Bearhug":http://bot.bearhug.org/
 * "Benzinga":http://benzinga.com/
 * "BigBasket":http://bigbasket.com/
