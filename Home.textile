@@ -38,6 +38,7 @@ Please add your company/website to this list.
 * "AdStack":http://adstack.com/
 * "Airpim":http://airpim.com/
 * "Amplify":http://amplify.com/
+* "AmqpHosting":https://www.amqphosting.com/
 * "AOL/StudioNow":http://studionow.com/
 * "Appazur Solutions":http://www.appazur.com/
 * "AppScale Systems":http://appscale.com/
@@ -144,7 +145,6 @@ Please add your company/website to this list.
 * "Quintia":http://www.quintia.com/
 * "Quote Roller":http://quoteroller.com/
 * "Radity":http://www.radity.com/
-* "RabbitmqHosting":https://www.rabbitmqhosting.com/
 * "Readability":https://www.readability.com/
 * "Recruiterbox":http://recruiterbox.com/
 * "Redbeacon":http://www.redbeacon.com/
