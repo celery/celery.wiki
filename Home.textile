@@ -79,6 +79,7 @@ Please add your company/website to this list.
 * "Errormator":http://errormator.com/
 * "ex.fm":http://ex.fm/
 * "Field Information Solutions":http://field.buzz/
+* "Finch Scoradia" : http://scoradia.com
 * "G Adventures":http://www.gadventures.com
 * "gandi.net":http://www.gandi.net/
 * "Globo.com":http://globo.com
