@@ -158,6 +158,7 @@ Please add your company/website to this list.
 * "Rent A Car Now":http://www.rentacarnow.com
 * "Revolution Systems":http://www.revsys.com
 * "SeedInvest":https://www.seedinvest.com
+* "Singular":https://www.singular.net
 * "Skeedy":http://skeedy.com
 * "Smore":http://www.smore.com
 * "Stacked.in News":http://stacked.in
