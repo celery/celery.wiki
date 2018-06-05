@@ -150,6 +150,7 @@ Please add your company/website to this list.
 * "PRX.co":https://www.prx.co
 * "Quintia":http://www.quintia.com/
 * "Quote Roller":http://quoteroller.com/
+* "Qwyk":https://www.qwyk.io/
 * "Radity":http://www.radity.com/
 * "Readability":https://www.readability.com/
 * "Recruiterbox":http://recruiterbox.com/
