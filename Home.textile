@@ -74,6 +74,7 @@ Please add your company/website to this list.
 * "DoorDash":http://doordash.com
 * "Dow Jones":http://dowjones.com
 * "DUO Interactive":http://duointeractive.com/
+* "Dynamic Yield":https://www.dynamicyield.com/
 * "Earshot":http://www.earshotinc.com/
 * "Ebury":http://ebury.com/
 * "edelight GmbH":http://www.edelight-group.com/
