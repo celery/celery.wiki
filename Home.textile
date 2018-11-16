@@ -123,6 +123,7 @@ Please add your company/website to this list.
 * "MosaicHUB":http://www.mosaichub.com
 * "Mozilla Add-ons":https://addons.mozilla.org/
 * "ModeWalk":http://www.modewalk.com/
+* "MotionLogic":https://www.motionlogic.de/
 * "Munin Exchange":http://exchange.munin-monitoring.org/
 * "The Muse":http://www.themuse.com/
 * "MyNews":http://www.mynews.es
