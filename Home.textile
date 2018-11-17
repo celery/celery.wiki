@@ -4,7 +4,7 @@ h2. Getting Involved
 
 * Discuss the framework at the "Celery mailing list":http://groups.google.com/group/celery-users
 * Post an issue or feature request at the "Issue Tracker":http://github.com/celery/celery/issues
-* Follow "asksol":http://twitter.com/asksol on twitter to keep up to date
+* Follow "Asif":http://twitter.com/auvipy on twitter to keep up to date
 * View the "Source":http://github.com/celery/celery
 
 h2. Projects / Applications using/for Celery.
