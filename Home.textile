@@ -155,7 +155,7 @@ Please add your company/website to this list.
 * "Quintia":http://www.quintia.com/
 * "Quote Roller":http://quoteroller.com/
 * "Qwyk":https://www.qwyk.io/
-* "Radity":http://www.radity.com/
+* "Radity":https://radity.com/
 * "Readability":https://www.readability.com/
 * "Read the Docs":https://readthedocs.org/
 * "Recruiterbox":http://recruiterbox.com/
