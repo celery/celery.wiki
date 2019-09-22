@@ -196,6 +196,7 @@ Please add your company/website to this list.
 * "Whiskey Media":http://www.whiskeymedia.com
 * "Wildfish":http://wildfish.com/
 * "Wordtree":http://wordtree.io/
+* "YCharts":https://ycharts.com
 * "Yipit":http://yipit.com
 * "YippieMove":http://www.yippiemove.com
 * "Yosilo.se":http://www.yosilo.se
