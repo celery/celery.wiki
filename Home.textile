@@ -60,7 +60,6 @@ Please add your company/website to this list.
 * "CashStar":http://cashstar.com/
 * "Circa":http://cir.ca/
 * "Clevertim CRM":http://www.clevertim.com/
-* "Close.io":http://close.io/
 * "CommCare":https://www.commcarehq.org/
 * "Competera price intelligence":http://competera.net/
 * "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
