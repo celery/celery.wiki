@@ -23,6 +23,7 @@ that extends the functionality of Celery, please add it to this list.
 * "GWCelery":https://git.ligo.org/emfollow/gwcelery - A simple and reliable package for annotating and orchestrating LIGO/Virgo gravitational-wave alerts, built from widely used open source components.
 * "mixpanel-celery":http://github.com/winhamwr/mixpanel-celery by winhamwr — Asynchronous event tracking for Mixpanel using Celery.
 * "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
+* "Odoo Celery":https://www.odoo.com/apps/modules/12.0/celery -- Odoo module which integrates Celery as univeral task queue system to call (API based), control and monitor tasks within Odoo.
 * "Pulp":http://www.pulpproject.org/ -- a platform for managing repositories of content, such as software packages, and making it available to a large numbers of consumers.
 * "Redash":http://redash.io -- a great Business Intelligence tool
 * "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
