@@ -72,6 +72,7 @@ Please add your company/website to this list.
 * "DataMarket":http://datamarket.com/
 * "DebateNirvana":http://debatenirvana.com/
 * "DemandMedia":http://demandmedia.com
+* "Dendi":https://dendisoftware.com/
 * "Domain51":http://domain51.com
 * "DoorDash":http://doordash.com
 * "Dow Jones":http://dowjones.com
