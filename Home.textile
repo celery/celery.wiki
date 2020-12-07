@@ -7,6 +7,16 @@ h2. Getting Involved
 * Follow "Asif":http://twitter.com/auvipy on twitter to keep up to date
 * View the "Source":http://github.com/celery/celery
 
+h2. Governance
+
+The Celery core contributors team meets on a semi-regular basis to discuss goals
+and the project roadmap. Meetings are advertised on the Celery OpenCollective
+project page and agendas are published on this wiki prior to the event. Minutes
+are published to this wiki after the meeting concludes.
+
+ * "Celery OpenCollective project":https://opencollective.com/celery
+ * [[Meetings Index|Governance/Core Meetings]]
+
 h2. Projects / Applications using/for Celery.
 
 If you have a project or application using Celery, or if you have something
