@@ -1,0 +1,32 @@
+h1. Core Contributors Meeting - 11 December 2020
+
+"OpenCollective Event":https://opencollective.com/celery/events/core-contributors-meeting-a94b67f2
+
+**Chair:** "@thedrow":https://github.com/thedrow
+**Minutes:** "@xirdneh":https://github.com/xirdneh
+
+h2. Agenda
+
+ * Roadmap
+ ** Review of goals for "5.1":https://github.com/celery/celery/issues?q=is%3Aopen+is%3Aissue+milestone%3A5.1.0 (@xirdneh)
+ ** Patch release timelines (@maybe-sybr)
+ ** Review of "CEP":https://github.com/celery/ceps/ stewardship and progress (@thedrow)
+ ** Introduction of the Jumpstarter framework (@thedrow)
+
+ * Infrastructure
+ ** Migration from Travis (@xirdneh)
+
+ * Finance
+ ** OpenCollective (@thedrow)
+ *** New copy for the OpenCollective page
+ *** OpenCollective membership for core team
+ *** Support tiers and use of the OpenCollective bot
+ ** Pulling TideLift revenue into OpenCollective (@thedrow)
+ ** New revenue streams (@thedrow)
+
+h2. Grooming
+
+A small backlog grooming session will occur as time allows. Good candidates
+for discussion include:
+
+ * _None yet_
