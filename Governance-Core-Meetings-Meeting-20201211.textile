@@ -12,6 +12,7 @@ h2. Agenda
  ** Patch release timelines (@maybe-sybr)
  ** Review of "CEP":https://github.com/celery/ceps/ stewardship and progress (@thedrow)
  ** Introduction of the Jumpstarter framework (@thedrow)
+ ** Consul [race condition](https://github.com/celery/celery/issues/5605#issuecomment-740581175) (@thedrow)
 
  * Infrastructure
  ** Migration from Travis (@xirdneh)
