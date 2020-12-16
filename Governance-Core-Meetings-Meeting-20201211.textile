@@ -30,3 +30,47 @@ A small backlog grooming session will occur as time allows. Good candidates
 for discussion include:
 
  * Consul "race condition":https://github.com/celery/celery/issues/5605#issuecomment-740581175 (@thedrow)
+
+h1. Minutes
+
+  * Migrating out of Travis-CI
+  ** Github Actions
+  ** Create a new Issue (CEPH)
+  ** Maybe start only running Unit test
+  ** Look for another CI for integration tests
+  ** Pick and choose when to run
+  ** Take a look at Azure actions
+  ** Assigned to @xirdneh
+  * Ads in docs for revenue.
+  ** Seems like read the docs is already serving some ads
+  ** We need to check with read the docs if we can put our own ads.
+  ** Assigned to @thedrow
+  * Figure out Fellow election
+  ** Define specifics about this role
+  ** **Moved to next meeting**
+  ** Omer is going to write a new description.
+  * Open Collective, invite every core member.
+  ** Assigned to Matt.
+  * OpenCollective bot configuration
+  ** Setup different tiers.
+  ** Define how support works.
+  ** 100 dlls tier, already there. 1/2 hour of support a month.
+  ** 500 dlls tier, 2 1/2 hour of support a month.
+  ** Assigned to @xirdneh
+  * Patch release plan
+  ** Move to a continuous release.
+  ** Follow up CEPH to add continuous release Cycle
+  ** Needs assignee.
+  * CEP follow-up
+  ** Assigned Matus
+  * Start assigning/closing old PRs
+  ** Assigned to everyone.
+  * Jumpstarter framework
+  ** Framework to manage services
+  ** Plan for a v6.0 and leave v5.x as an LTS
+  ** Omer will create the repo and start assigning issues
+  * Consul race condition.
+  ** Don't use requests.get
+  ** Need more information in issue
+  ** Main assignee Matt but everyone should pitch in.
+  * Next meeting Jan 9th
