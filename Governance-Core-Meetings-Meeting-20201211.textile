@@ -33,6 +33,8 @@ for discussion include:
 
 h1. Minutes
 
+Attendees: @thedrow, @maybe-sybr, @matusvalo, @xirdneh
+
   * Migrating out of Travis-CI
   ** Github Actions
   ** Create a new Issue (CEPH)
