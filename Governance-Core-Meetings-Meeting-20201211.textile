@@ -37,7 +37,7 @@ Attendees: @thedrow, @maybe-sybr, @matusvalo, @xirdneh
 
   * Migrating out of Travis-CI
   ** Github Actions
-  ** Create a new Issue (CEPH)
+  ** Create a new Issue (CEP)
   ** Maybe start only running Unit test
   ** Look for another CI for integration tests
   ** Pick and choose when to run
@@ -61,7 +61,7 @@ Attendees: @thedrow, @maybe-sybr, @matusvalo, @xirdneh
   ** Assigned to @xirdneh
   * Patch release plan
   ** Move to a continuous release.
-  ** Follow up CEPH to add continuous release Cycle
+  ** Follow up CEP to add continuous release Cycle
   ** Needs assignee.
   * CEP follow-up
   ** Assigned Matus
