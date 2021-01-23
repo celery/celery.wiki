@@ -1,3 +1,6 @@
+*Chair*: @xirdneh
+*Minutes*: @thedrow
+
 ## Agenda
 
 * Migrating out of Travis-CI
