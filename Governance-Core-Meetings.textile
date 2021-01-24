@@ -5,7 +5,7 @@ h2. Upcoming  Meeting
 The next meeting is scheduled for: **Saturday January 30, 2021, 17:30 - 18:30 UTC**
 
  * "OpenCollective Event":https://opencollective.com/celery/events/
- * [[Agenda|Governance/Core Meetings/Meeting-20210130]]
+ * [[Agenda|Governance/Core Meeting - 2021 01 30]]
 
 h2. Previous Meetings
 
