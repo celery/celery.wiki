@@ -2,11 +2,11 @@ h1. Index of Core Contributors Meetings
 
 h2. Upcoming  Meeting
 
-The next meeting is scheduled for: **Friday, December 11, 2020, 08:00 PM - 09:00 PM UTC**
+The next meeting is scheduled for: **Saturday January 30, 2021, 17:30 - 18:30 UTC**
 
- * "OpenCollective Event":https://opencollective.com/celery/events/core-contributors-meeting-a94b67f2
- * [[Agenda|Governance/Core Meetings/Meeting-20201211]]
+ * "OpenCollective Event":https://opencollective.com/celery/events/
+ * [[Agenda|Governance/Core Meetings/Meeting-20201230]]
 
 h2. Previous Meetings
 
-_No meeting have yet occurred_
+ * [[Governance/Core-Meetings/Meeting-20201211]]
