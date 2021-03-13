@@ -84,7 +84,7 @@ plugins for Celery as we move forward with next-gen.
 ### New
 * @maybe-sybr
   * Team discussion thread on travis migrations and integration tests in Gitlab Actions
-  * Team discussion thread asking for any Celery related presentations for Youtube\
+  * Team discussion thread asking for any Celery related presentations for Youtube
   * Team discussion to progress fellowship election
 
 * @xirndeh
