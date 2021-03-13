@@ -19,9 +19,9 @@ Attendees:
 ### Outstanding action points
 
 * @maybe-sybr
-  * ~~Team discussion thread on travis migrations and integration tests in Gitlab Actions~~
-  * ~~Team discussion thread asking for any Celery related presentations for Youtube~~
-  * ~~Team discussion to progress fellowship election~~
+  * Team discussion thread on travis migrations and integration tests in Gitlab Actions (complete)
+  * Team discussion thread asking for any Celery related presentations for Youtube (complete)
+  * Team discussion to progress fellowship election (complete)
 
 * @xirndeh
   * Create Youtube channel
