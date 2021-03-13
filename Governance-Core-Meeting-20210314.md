@@ -59,8 +59,8 @@ Attendees: @maybe-sybr @xirndeh
 ### Project boards
 
 * We should make two new project boards
-  * One to track progress on CEPs
-  * One to track action points from these meetings
+  * One to track progress on CEPs - AP: unassigned
+  * One to track action points from these meetings - AP: unassigned
 
 ### Upcoming Releases Review
 
@@ -102,3 +102,5 @@ plugins for Celery as we move forward with next-gen.
 
 * **Unassigned**
   * CEP for ads in documentation (low priority)
+  * Add project board for CEPs
+  * Add project board for governance items or come up with a better way to track, e.g., these action items
