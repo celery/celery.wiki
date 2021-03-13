@@ -81,3 +81,24 @@ plugins for Celery as we move forward with next-gen.
 
 ## Action Point Summary
 
+### New
+* @maybe-sybr
+  * Team discussion thread on travis migrations and integration tests in Gitlab Actions
+  * Team discussion thread asking for any Celery related presentations for Youtube\
+  * Team discussion to progress fellowship election
+
+* @xirndeh
+  * Create Youtube channel
+  * Upload meeting recordings from 27 Feb, 14 Mar
+  * Write short overview of how to use Youtube
+  * Write CEP for use of pluggy in next-gen
+
+### Carried Forward
+* @thedrow
+  * Opencollective bot for other repos (low priority)
+
+* @auvipy
+  * Continuing management of migration from Travis CI
+
+* **Unassigned**
+  * CEP for ads in documentation (low priority)
