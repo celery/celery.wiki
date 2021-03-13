@@ -2,6 +2,8 @@
 
 **Minutes**: Undeclared
 
+**Meeting Event**: https://opencollective.com/celery/events/...
+
 ## Agenda
 
 ### Updates
