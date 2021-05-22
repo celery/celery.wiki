@@ -22,3 +22,9 @@
 
 ## Minutes
 
+TAsks:
+1. Release Kombu 5.1 (@thedrow)
+2. Release Celery 5.1 (current RC) (@thedrow)
+3. AMQP needs any updates? (@thedrow)
+4. Backport CLI to 5.0.x (@xirdneh)
+5. Backport bugfixes 4.x (@xirdneh)
