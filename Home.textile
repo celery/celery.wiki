@@ -83,6 +83,7 @@ Please add your company/website to this list.
 * "DebateNirvana":http://debatenirvana.com/
 * "DemandMedia":http://demandmedia.com
 * "Dendi":https://dendisoftware.com/
+* "DevKit":https://devkit.com/
 * "Domain51":http://domain51.com
 * "DoorDash":http://doordash.com
 * "Dow Jones":http://dowjones.com
@@ -216,6 +217,7 @@ Please add your company/website to this list.
 * "Yosilo.se":http://www.yosilo.se
 * "Zapier.com":http://zapier.com/
 * "Zazna.com":http://zazna.com
+* "Zext":http://zext.com/
 
 h2. Development
 
