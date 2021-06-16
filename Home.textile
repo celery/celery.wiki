@@ -120,6 +120,7 @@ Please add your company/website to this list.
 * "Jibe":http://www.jibecompany.com/
 * "Jusbrasil":http://www.jusbrasil.com.br/
 * "Kazoova":https://www.kazoova.com/
+* "Lambert Labs":https://lambertlabs.com/
 * "LampNote":https://lampnote.com/
 * "Lawrence Journal-World":http://www.ljworld.com
 * "Leftronic":https://www.leftronic.com
