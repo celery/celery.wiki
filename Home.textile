@@ -1,1 +1,238 @@
-s
+h1. Celery Wiki
+
+h2. Getting Involved
+
+* Discuss the framework at the "Celery mailing list":http://groups.google.com/group/celery-users
+* Post an issue or feature request at the "Issue Tracker":http://github.com/celery/celery/issues
+* Follow "Asif":http://twitter.com/auvipy on twitter to keep up to date
+* View the "Source":http://github.com/celery/celery
+
+h2. Governance
+
+The Celery core contributors team meets on a semi-regular basis to discuss goals
+and the project roadmap. Meetings are advertised on the Celery OpenCollective
+project page and agendas are published on this wiki prior to the event. Minutes
+are published to this wiki after the meeting concludes.
+
+ * "Celery OpenCollective project":https://opencollective.com/celery
+ * [[Meetings Index|Governance/Core Meetings]]
+
+h2. Projects / Applications using/for Celery.
+
+If you have a project or application using Celery, or if you have something
+that extends the functionality of Celery, please add it to this list.
+* "AppScale":http://github.com/AppScale/appscale.git by nlake44 - Implements Google App Engine TaskQueue API.
+* "Celery Director":https://github.com/ovh/celery-director —  Simple and rapid framework to build workflows with Celery.
+* "celery-paste":http://bitbucket.org/twillis/celery-paste/ by twillis — is a paste loader for Celery.
+* "celery-progress":https://github.com/czue/celery-progress by czue - provides drop-in progress bars for your Django/Celery applications
+* "django-celery-email":http://bitbucket.org/pmclanahan/django-celery-email by pmclanahan — A Django email backend using Celery.
+* "django-celery-model":https://github.com/mback2k/django-celery-model by mback2k — A Django extension which adds support for tracking Celery tasks assigned to Django model instances.
+* "django-celery-token-bucket":https://github.com/RegioHelden/django-celery-token-bucket by RegioHelden - A dynamic token bucket implementation using the database scheduler django-celery-beat.
+* "django-collector":http://github.com/kmpm/django-collector by kmpm — A django application that uses Celery for collecting measurements.
+* "django-projector":https://github.com/lukaszb/django-projector by lukaszb - Project management with repositories support written as Django app.
+* "django-queued-storage":http://github.com/seanbrant/django-queued-storage by seanbrant — Provides a proxy for django file storage, that allows you to upload files locally and eventually serve them remotely.
+* "durian":http://github.com/ask/durian by ask — Webhooks for Django.
+* "errand-boy":https://github.com/greyside/errand-boy — A memory-conscious alternative to os.fork() and subprocess.Popen() when using async workers.
+* "GWCelery":https://git.ligo.org/emfollow/gwcelery - A simple and reliable package for annotating and orchestrating LIGO/Virgo gravitational-wave alerts, built from widely used open source components.
+* "mixpanel-celery":http://github.com/winhamwr/mixpanel-celery by winhamwr — Asynchronous event tracking for Mixpanel using Celery.
+* "opus":http://opus.ncsu.edu -- a web applications and services management platform which creates a secure platform as a service environment using celery and rabbitMQ as its message bus
+* "Odoo Celery":https://www.odoo.com/apps/modules/12.0/celery -- Odoo module which integrates Celery as univeral task queue system to call (API based), control and monitor tasks within Odoo.
+* "Pulp":http://www.pulpproject.org/ -- a platform for managing repositories of content, such as software packages, and making it available to a large numbers of consumers.
+* "Redash":http://redash.io -- a great Business Intelligence tool
+* "RhodeCode":http://rhodecode.org by marcinkuzminski - Mercurial repository browser/management tool
+* "STARS":http://stars.aashe.org -- Sustainability Tracking, Assessment & Rating System
+* "TyphoonAE":https://sites.google.com/site/gaeasaframework/typhoonae by Tobias Rodäbel - Alternative serving environment to run Google App Engine Python applications.
+* "365Video":http://www.cobalys.com/365video/index.html by Cobalys - Video Blogging Platform based on Django, Celery and FFMpeg. Released under GPLv3.
+* "sea-cucumber":https://github.com/duointeractive/sea-cucumber - A celery-backed Django email backend that sends emails via Amazon Simple Email Service (SES).
+* "Apache Airflow":http://airflow.apache.org/ / "Airflow Github":https://github.com/apache/incubator-airflow - Airflow is a platform to programmatically author, schedule, and monitor workflows.
+
+h2. Companies/websites using Celery
+
+Please add your company/website to this list.
+
+* "3Top":http://www.3top.com/
+* "AdRoll":http://adroll.com/
+* "AdStack":http://adstack.com/
+* "Airpim":http://airpim.com/
+* "Amplify":http://amplify.com/
+* "AmqpHosting":https://www.amqphosting.com/
+* "AOL/StudioNow":http://studionow.com/
+* "Appazur Solutions":http://www.appazur.com/
+* "AppScale Systems":http://appscale.com/
+* "Archfinch":http://archfinch.com/
+* "Association for the Advancement of Sustainability in Higher Education":http://www.aashe.org/
+* "Autosprite":https://autosprite.ru/
+* "Bearhug":http://bot.bearhug.org/
+* "Benzinga":http://benzinga.com/
+* "BigBasket":http://bigbasket.com/
+* "Borsala":http://borsala.com/
+* "BotDoc":http://botdoc.io/
+* "Brand Networks":https://bn.co/
+* "Buruki":http://buruki.ru/
+* "Cantemo":http://cantemo.com/
+* "Captureshot":http://captureshot.com
+* "CashStar":http://cashstar.com/
+* "Circa":http://cir.ca/
+* "Clevertim CRM":http://www.clevertim.com/
+* "CommCare":https://www.commcarehq.org/
+* "Competera price intelligence":http://competera.net/
+* "Conversocial":http://conversocial.com by "iPlatform":http://theiplatform.com
+* "Cowrywise":https://cowrywise.com
+* "Cox Media Group Digital":http://cmgdigital.com/
+* "Crowdbooster":http:crowdbooster.com/
+* "Crucial":http://crucial-systems.com/
+* "Curata":http://curata.com/
+* "DataMarket":http://datamarket.com/
+* "DebateNirvana":http://debatenirvana.com/
+* "DemandMedia":http://demandmedia.com
+* "Dendi":https://dendisoftware.com/
+* "DevKit":https://devkit.com/
+* "Domain51":http://domain51.com
+* "DoorDash":http://doordash.com
+* "Dow Jones":http://dowjones.com
+* "DUO Interactive":http://duointeractive.com/
+* "Dynamic Yield":https://www.dynamicyield.com/
+* "Earshot":http://www.earshotinc.com/
+* "Ebury":http://ebury.com/
+* "edelight GmbH":http://www.edelight-group.com/
+* "Emerging Threats":http://emergingthreats.net/
+* "Enter Concursos":http://www.enterconcursos.com.br
+* "Environment Systems Ltd":https://www.envsys.co.uk/
+* "Expert.io":http://expert.io/
+* "Erigones":http://www.erigones.com/
+* "Errormator":http://errormator.com/
+* "ex.fm":http://ex.fm/
+* "Field Information Solutions":http://field.buzz/
+* "Finch Scoradia":http://scoradia.com
+* "FreshBooks":https://www.freshbooks.com
+* "G Adventures":http://www.gadventures.com
+* "gandi.net":http://www.gandi.net/
+* "Globo.com":http://globo.com
+* "Glow":http://thisisglow.com
+* "Gro Intelligence":http://www.gro-intelligence.com
+* "Grofers":https://grofers.com/
+* "Harvest Digital Agriculture":http://www.harvest-postproduction.com
+* "Hive":http://www.hive.co
+* "HomeAway.com":https://www.homeaway.com
+* "Howsthe.com Website Monitoring":http://www.howsthe.com
+* "HUB Publishers":http://www.hub.nl
+* "iDoneThis":http://idonethis.com
+* "infinigongroup":http://infinigongroup.com 
+* "Jamendo":http://jamendo.com/
+* "Jana":http://www.jana.com
+* "Jibe":http://www.jibecompany.com/
+* "Jusbrasil":http://www.jusbrasil.com.br/
+* "Kazoova":https://www.kazoova.com/
+* "Lambert Labs":https://lambertlabs.com/
+* "LampNote":https://lampnote.com/
+* "Lawrence Journal-World":http://www.ljworld.com
+* "Leftronic":https://www.leftronic.com
+* "Life Technologies / ION Torrent":https://github.com/iontorrent/TS
+* "LIGO Scientific Collaboration":https://ligo.org
+* "Liquidus":http://www.liquidustech.com
+* "Longaccess":http://www.longaccess.com
+* "Lukum":http://lukum.org
+* "Mahalo":http://www.mahalo.com
+* "Maishoku":https://www.maishoku.com
+* "Markafoni":http://www.markafoni.com/
+* "Marketfy":http://marketfy.com
+* "MediaGoblin":http://mediagoblin.org
+* "MetaMetrics":http://engagingenglish.com
+* "Metaname":http://www.metaname.co.nz/
+* "MindSnacks":http://www.mindsnacks.com/
+* "Mixcloud":http://www.mixcloud.com
+* "MosaicHUB":http://www.mosaichub.com
+* "Mozilla Add-ons":https://addons.mozilla.org/
+* "ModeWalk":http://www.modewalk.com/
+* "MotionLogic":https://www.motionlogic.de/
+* "Munin Exchange":http://exchange.munin-monitoring.org/
+* "The Muse":http://www.themuse.com/
+* "MyNews":http://www.mynews.es
+* "MyVR":http://www.myvr.com/
+* "nablavfx":http://www.nablavfx.com
+* "NewsCred":http://www.newscred.com/
+* "Needle":http://www.needle.com/
+* "NestSeekers International":http://www.nestseekers.com/
+* "NewsBlur":http://www.newsblur.com
+* "Nextdoor":http://www.nextdoor.com
+* "Nokia Siemens Networks":http://www.nokiasiemensnetworks.com/
+* "OpenGov":https://opengov.com/
+* "OpenLearning.com":http://www.openlearning.com/
+* "Opera Software":http://opera.com
+* "OrbitalAds":https://orbitalads.io/
+* "OneReceipt":http://www.onereceipt.com/
+* "OVH":https://www.ovh.com/
+* "Paytrek":https://www.paytrek.com/
+* "PayPerks":http://www.payperks.com/
+* "PBS":http://www.pbs.org
+* "Percolate":http://percolate.com/
+* "Pitchup.com":http://www.pitchup.com/
+* "Pixomondo":http://www.pixomondo.com/
+* "Podio":https://podio.com/
+* "PolicyStat":http://policystat.com/
+* "Priceonomics Price Guides":http://priceonomics.com/
+* "Prontotype":http://prontotype.us/
+* "PRX.co":https://www.prx.co
+* "Quintia":http://www.quintia.com/
+* "Quote Roller":http://quoteroller.com/
+* "Qwyk":https://www.qwyk.io/
+* "Radity":https://radity.com/
+* "Readability":https://www.readability.com/
+* "Read the Docs":https://readthedocs.org/
+* "Recruiterbox":http://recruiterbox.com/
+* "Redbeacon":http://www.redbeacon.com/
+* "Red Hat":https://www.redhat.com/en
+* "Rent A Car Now":http://www.rentacarnow.com
+* "Revolution Systems":http://www.revsys.com
+* "SeedInvest":https://www.seedinvest.com
+* "Singular":https://www.singular.net
+* "Skeedy":http://skeedy.com
+* "Smore":http://www.smore.com
+* "Stacked.in News":http://stacked.in
+* "Storybird":http://storybird.com
+* "StoryMarket":http://www.storymarket.com/
+* "Street Drama (Facebook Game)":http://apps.facebook.com/street_drama/
+* "StreetVoice":http://streetvoice.com/
+* "STYLIGHT":http://www.stylight.de/
+* "Systema Python Development":http://syste.ma/
+* "TaxBit":https://www.taxbit.com
+* "TestFlight":http://testflightapp.com/
+* "TicketGuardian":https://ticketguardian.net/
+* "Top Stats (Facebook App)":http://apps.facebook.com/topstats/
+* "Topics.io":http://topics.io
+* "TongDun Anti-Fraud Service":https://www.tongdun.cn
+* "Two Scoops Academy":https://twoscoops.academy
+* "Uber":https://www.uber.com
+* "Venmo":https://venmo.com
+* "Vnet a.s.":https://vnet.sk/en/
+* "Votizen":https://www.votizen.com/
+* "Vsosisku.ru":http://vsosisku.ru
+* "WakaTime":https://wakatime.com
+* "Wave Accounting":http://waveaccounting.com
+* "Webreactor":http://www.webreactor.eu/
+* "Wello":http://www.wello.co/
+* "What an App!":http://whatanapp.com/
+* "Whiskey Media":http://www.whiskeymedia.com
+* "Wildfish":http://wildfish.com/
+* "Wordtree":http://wordtree.io/
+* "YCharts":https://ycharts.com
+* "Yipit":http://yipit.com
+* "YippieMove":http://www.yippiemove.com
+* "Yosilo.se":http://www.yosilo.se
+* "Zapier.com":http://zapier.com/
+* "Zazna.com":http://zazna.com
+* "Zemtu":https://www.zemtu.com
+* "Zext":http://zext.com/
+* "ZUUM TRANSPORTATION":https://zuumapp.com/
+
+h2. Development
+
+[[Roadmap]]
+[[Release cycle]]
+[[Release Procedure]]
+
+h3. Proposals
+
+[[Rewriting the periodic task service.]]
+[[Revoking Tasks]]
+[[Rewriting the AMQP routing options.]]
