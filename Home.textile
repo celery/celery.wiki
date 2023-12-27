@@ -209,6 +209,7 @@ Please add your company/website to this list.
 * "Vsosisku.ru":http://vsosisku.ru
 * "WakaTime":https://wakatime.com
 * "Wave Accounting":http://waveaccounting.com
+* "Wealthy":https://wealthy.in/
 * "Webreactor":http://www.webreactor.eu/
 * "Wello":http://www.wello.co/
 * "What an App!":http://whatanapp.com/
